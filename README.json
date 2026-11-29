@@ -18,10 +18,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T10:51:38Z",
-                "open_issues": 62,
+                "open_issues": 69,
                 "owner": "solidjs",
                 "repo": "solid",
-                "stars": 36997,
+                "stars": 37015,
                 "topics": [
                   "declarative",
                   "fine-grained",
@@ -48,10 +48,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T10:51:38Z",
-                "open_issues": 62,
+                "open_issues": 69,
                 "owner": "solidjs",
                 "repo": "solid",
-                "stars": 36997,
+                "stars": 37015,
                 "topics": [
                   "declarative",
                   "fine-grained",
@@ -213,7 +213,7 @@
                     "open_issues": 6,
                     "owner": "solidjs",
                     "repo": "templates",
-                    "stars": 545,
+                    "stars": 546,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:12:10.187Z"
@@ -399,8 +399,8 @@
                 "id": 454158645,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-22T14:01:13Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-29T11:26:31Z",
+                "open_issues": 7,
                 "owner": "riccardoperra",
                 "repo": "codeimage",
                 "stars": 2096,
@@ -434,7 +434,7 @@
                 "language": "Rust",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-10-07T03:43:32Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "Tura-AI",
                 "repo": "tura",
                 "stars": 668,
@@ -1189,7 +1189,7 @@
                     "open_issues": 81,
                     "owner": "PuruVJ",
                     "repo": "neodrag",
-                    "stars": 2453,
+                    "stars": 2452,
                     "topics": [
                       "draggable",
                       "javascript",
@@ -1751,7 +1751,7 @@
                 "open_issues": 35,
                 "owner": "solidjs",
                 "repo": "solid-router",
-                "stars": 1330,
+                "stars": 1331,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:12:10.187Z"
@@ -1884,7 +1884,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T03:41:02Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "solidjs-community",
                 "repo": "solid-primitives",
                 "stars": 1579,
@@ -2101,10 +2101,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-28T10:51:38Z",
-                "open_issues": 62,
+                "open_issues": 69,
                 "owner": "solidjs",
                 "repo": "solid",
-                "stars": 36997,
+                "stars": 37015,
                 "topics": [
                   "declarative",
                   "fine-grained",
@@ -2234,7 +2234,7 @@
                 "open_issues": 18,
                 "owner": "solidjs-community",
                 "repo": "solid-aria",
-                "stars": 293,
+                "stars": 294,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:12:10.187Z"
@@ -3026,7 +3026,7 @@
                 "open_issues": 4,
                 "owner": "solidjs",
                 "repo": "solid-start",
-                "stars": 5929,
+                "stars": 5928,
                 "topics": [
                   "file-system-routing",
                   "fine-grained-reactivity",
@@ -3117,7 +3117,7 @@
                 "open_issues": 180,
                 "owner": "BuilderIO",
                 "repo": "mitosis",
-                "stars": 14490,
+                "stars": 14497,
                 "topics": [
                   "angular",
                   "builder",
@@ -3298,7 +3298,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:57:41.188Z",
+    "last_updated": "2026-11-29T13:59:33.041Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated resources on building sites with SolidJS, a brand new way(now 1.0) to build Javascript based interactive web applications. A very close looking cousin to React/JSX by syntax, and to Svelte by few important principles(compiler and fine-grained reactivity), it's a highly optimised way to deliver web applications with best-in-class performance. ",
