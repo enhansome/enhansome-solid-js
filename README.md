@@ -7,7 +7,7 @@
   <br>
 </p>
 
-## Awesome Solid.js [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,757 | 🐛 103 | 📅 2026-09-02
+## Awesome Solid.js [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,341 | 🐛 102 | 📅 2026-09-02
 
 > A curated list of awesome things related to SolidJS
 
@@ -41,8 +41,8 @@
 
 ### Official Resources
 
-* [GitHub Repo](https://github.com/solidjs/solid) ⭐ 37,015 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-28
-* [Release Notes](https://github.com/solidjs/solid/releases) ⭐ 37,015 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-28
+* [GitHub Repo](https://github.com/solidjs/solid) ⭐ 37,035 | 🐛 72 | 🌐 TypeScript | 📅 2026-11-30
+* [Release Notes](https://github.com/solidjs/solid/releases) ⭐ 37,035 | 🐛 72 | 🌐 TypeScript | 📅 2026-11-30
 * [Playground](https://github.com/solidjs/solid-playground) ⭐ 246 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-27
 * [Official Guide](https://www.solidjs.com/guide)
 * [Official Tutorial](https://www.solidjs.com/tutorial)
@@ -114,7 +114,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Starter Kits
 
-* [Solid Templates](https://github.com/solidjs/templates) ⭐ 546 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-22(official)
+* [Solid Templates](https://github.com/solidjs/templates) ⭐ 546 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29(official)
 * [DBEST Stack](https://github.com/itsyoboieltr/dbest-stack) ⭐ 98 | 🐛 0 | 🌐 TypeScript | 📅 2024-08-25 - DrizzleORM, Bun, ElysiaJS, SolidStart, Tailwind CSS stack.
 * [Solid + Supabase Starter Kit](https://github.com/one-aalam/solid-starter-kit) ⭐ 75 | 🐛 2 | 🌐 TypeScript | 📅 2022-01-29 - Solid + Supabase Starter Kit is an opinionated boilerplate, with all the bells and whistles you want ready, up and running when starting a SolidJS project with Supabase
 * [Solid + Wundergraph](https://github.com/verdavaine/solidgraph) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2022-08-30 - Build applications with SolidJs and WunderGraph
@@ -173,7 +173,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ### Open Source
 
-* [Codeimage.dev](https://github.com/riccardoperra/codeimage) ⭐ 2,096 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-29 - Create elegant screenshots of your source code. Built with SolidJS
+* [Codeimage.dev](https://github.com/riccardoperra/codeimage) ⭐ 2,095 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - Create elegant screenshots of your source code. Built with SolidJS
 * [Tura](https://github.com/Tura-AI/tura) ⭐ 668 | 🐛 5 | 🌐 Rust | 📅 2026-10-07 - Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it. Its desktop GUI is built with SolidJS.
   *more coming soon...*
 * [Bloki.app](https://github.com/MrFoxPro/bloki) ⭐ 43 | 🐛 0 | 🌐 TypeScript | 📅 2024-10-14 - Blocks-based collaborative editor
@@ -255,14 +255,14 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Map
 
-* [Solid MapGL](https://github.com/GIShub4/solid-map-gl) ⭐ 137 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-22
+* [Solid MapGL](https://github.com/GIShub4/solid-map-gl) ⭐ 137 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29
 
 <!-- #### Audio / Video -->
 
 #### Markdown
 
 * [Solid Markdown](https://github.com/andi23rosca/solid-markdown) ⭐ 147 | 🐛 8 | 🌐 TypeScript | 📅 2025-11-29 - Render Markdown as Solid components
-* [Solid MDX](https://github.com/high1/solid-jsx) ⭐ 87 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-28
+* [Solid MDX](https://github.com/high1/solid-jsx) ⭐ 87 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-30
 
 #### Drag and Drop
 
@@ -330,7 +330,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ### Routing
 
-* [Solid App Router](https://github.com/solidjs/solid-app-router) ⭐ 1,331 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-20(official)
+* [Solid App Router](https://github.com/solidjs/solid-app-router) ⭐ 1,332 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-20(official)
 * [Solid Tiny Router](https://github.com/LXSMNSYC/solid-tiny-router) ⭐ 24 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-03 - Tiny routing library for SolidJS
 * [Solid Typefu Router5](https://github.com/mikeplus64/solid-typefu-router5) ⭐ 18 | 🐛 0 | 🌐 TypeScript | 📅 2023-01-14
 
@@ -341,12 +341,12 @@ Ryan's in-depth streams on all things Solid & reactivity
 ### Internationalisation
 
 * [Typesafe i18n](https://github.com/ivanhofer/typesafe-i18n/tree/main/packages/adapter-solid) ⭐ 2,477 | 🐛 43 | 🌐 TypeScript | 📅 2026-03-22 - SolidJS adapter for [typesafe-i18n](https://github.com/ivanhofer/typesafe-i18n) ⭐ 2,477 | 🐛 43 | 🌐 TypeScript | 📅 2026-03-22
-* [Solid Primitives — i18n](https://github.com/solidjs-community/solid-primitives/tree/main/packages/i18n#readme) ⭐ 1,579 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-28 - Library of internationalisation primitives.
+* [Solid Primitives — i18n](https://github.com/solidjs-community/solid-primitives/tree/main/packages/i18n#readme) ⭐ 1,579 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - Library of internationalisation primitives.
 * [i18n-pro/solid](https://github.com/i18n-pro/solid) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-06 - Lightweight, simple, flexible, automatic translation internationalization tool for Solid
 
 ### State Management
 
-* [Effector](https://github.com/effector/effector/tree/master/packages/effector-solid) ⭐ 4,852 | 🐛 170 | 🌐 TypeScript | 📅 2026-11-26
+* [Effector](https://github.com/effector/effector/tree/master/packages/effector-solid) ⭐ 4,851 | 🐛 170 | 🌐 TypeScript | 📅 2026-11-26
 * [Solid Zustand](https://github.com/wobsoriano/solid-zustand) ⭐ 152 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-10
 * [Solid Services](https://github.com/exelord/solid-services) ⭐ 102 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27
 * [Solid Nanostores](https://github.com/nanostores/solid) ⭐ 82 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-14
@@ -355,8 +355,8 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ### Web Components
 
-* [Solid Element](https://github.com/solidjs/solid/tree/main/packages/solid-element) ⭐ 37,015 | 🐛 69 | 🌐 TypeScript | 📅 2026-11-28 - Library for authoring web components with SolidJS.
-* [Lume Element](https://github.com/lume/element) ⭐ 189 | 🐛 32 | 🌐 TypeScript | 📅 2026-04-25 - Fast and simple custom elements
+* [Solid Element](https://github.com/solidjs/solid/tree/main/packages/solid-element) ⭐ 37,035 | 🐛 72 | 🌐 TypeScript | 📅 2026-11-30 - Library for authoring web components with SolidJS.
+* [Lume Element](https://github.com/lume/element) ⭐ 190 | 🐛 32 | 🌐 TypeScript | 📅 2026-04-25 - Fast and simple custom elements
 
 ### Frameworks & Component Libraries
 
@@ -398,7 +398,7 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 ### Querying/GraphQL
 
 * [Solid URQL](https://github.com/Acidic9/solid-urql) ⭐ 34 | 🐛 9 | 🌐 TypeScript | 📅 2022-05-31
-* [@stitchapi/solid](https://github.com/rejifald/StitchAPI/tree/main/packages/solid) ⭐ 21 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-23 ([NPM](https://www.npmjs.com/package/@stitchapi/solid)) - Streaming-first StitchAPI bindings: typed, validated `createStitch` / `createStitchStream` primitives that reconcile a Solid store as response deltas arrive.
+* [@stitchapi/solid](https://github.com/rejifald/StitchAPI/tree/main/packages/solid) ⭐ 21 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-30 ([NPM](https://www.npmjs.com/package/@stitchapi/solid)) - Streaming-first StitchAPI bindings: typed, validated `createStitch` / `createStitchStream` primitives that reconcile a Solid store as response deltas arrive.
 * [TanStack Solid Query](https://tanstack.com/query/v4) ([NPM](https://www.npmjs.com/package/@tanstack/solid-query))
 
 ### Testing
@@ -432,13 +432,13 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 
 ### SSR
 
-* [Solid Start](https://github.com/solidjs/solid-start) ⭐ 5,928 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-18 - Official meta framework for SolidJS
+* [Solid Start](https://github.com/solidjs/solid-start) ⭐ 5,928 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - Official meta framework for SolidJS
 * [create-jd-app](https://github.com/OrJDev/create-jd-app) ⭐ 668 | 🐛 0 | 🌐 TypeScript | 📅 2025-03-21 - The quickest and most efficient way to start new full stack, type safed Solid web app
 * [Solidus JS](https://github.com/Perivel/solidus-js) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2023-02-24 - Plug-and-Play SSR for SolidJS (In Development)
 
 ### Works with Solid
 
-* [Mitosis](https://github.com/BuilderIO/mitosis) ⭐ 14,497 | 🐛 180 | 🌐 TypeScript | 📅 2026-11-27([playground](https://mitosis.builder.io/?outputTab=solid))
+* [Mitosis](https://github.com/BuilderIO/mitosis) ⭐ 14,501 | 🐛 180 | 🌐 TypeScript | 📅 2026-11-27([playground](https://mitosis.builder.io/?outputTab=solid))
 * [Vite Plugin - SSR](https://vite-plugin-ssr.com/)([Solid Example](https://github.com/brillout/vite-plugin-ssr/tree/master/examples/solid) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-08)
 * [Astro](https://astro.build/)
 
@@ -455,4 +455,4 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
