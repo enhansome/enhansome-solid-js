@@ -17,11 +17,11 @@
                 "id": 130884470,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:05:42Z",
-                "open_issues": 76,
+                "last_commit": "2026-12-03T00:50:54Z",
+                "open_issues": 81,
                 "owner": "solidjs",
                 "repo": "solid",
-                "stars": 37050,
+                "stars": 37079,
                 "topics": [
                   "declarative",
                   "fine-grained",
@@ -47,11 +47,11 @@
                 "id": 130884470,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:05:42Z",
-                "open_issues": 76,
+                "last_commit": "2026-12-03T00:50:54Z",
+                "open_issues": 81,
                 "owner": "solidjs",
                 "repo": "solid",
-                "stars": 37050,
+                "stars": 37079,
                 "topics": [
                   "declarative",
                   "fine-grained",
@@ -81,7 +81,7 @@
                 "open_issues": 23,
                 "owner": "solidjs",
                 "repo": "solid-playground",
-                "stars": 246,
+                "stars": 248,
                 "topics": [
                   "compiler",
                   "repl",
@@ -437,7 +437,7 @@
                 "open_issues": 5,
                 "owner": "Tura-AI",
                 "repo": "tura",
-                "stars": 668,
+                "stars": 666,
                 "topics": [
                   "agent",
                   "agentic-ai",
@@ -789,7 +789,7 @@
                     "open_issues": 88,
                     "owner": "unplugin",
                     "repo": "unplugin-icons",
-                    "stars": 4961,
+                    "stars": 4962,
                     "topics": [
                       "iconify",
                       "icons",
@@ -820,7 +820,7 @@
                     "open_issues": 23,
                     "owner": "x64Bits",
                     "repo": "solid-icons",
-                    "stars": 355,
+                    "stars": 354,
                     "topics": [
                       "brands",
                       "design",
@@ -1157,7 +1157,7 @@
                     "id": 441287908,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T01:16:08Z",
+                    "last_commit": "2026-12-02T20:52:50Z",
                     "open_issues": 15,
                     "owner": "high1",
                     "repo": "solid-jsx",
@@ -1260,11 +1260,11 @@
                     "id": 549650165,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T23:59:32Z",
-                    "open_issues": 43,
+                    "last_commit": "2026-12-03T01:40:01Z",
+                    "open_issues": 44,
                     "owner": "inokawa",
                     "repo": "virtua",
-                    "stars": 3774,
+                    "stars": 3776,
                     "topics": [
                       "angular",
                       "datagrid",
@@ -1748,10 +1748,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-20T03:03:01Z",
-                "open_issues": 38,
+                "open_issues": 39,
                 "owner": "solidjs",
                 "repo": "solid-router",
-                "stars": 1332,
+                "stars": 1333,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:12:10.187Z"
@@ -1884,10 +1884,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-12-01T03:22:47Z",
-                "open_issues": 2,
+                "open_issues": 4,
                 "owner": "solidjs-community",
                 "repo": "solid-primitives",
-                "stars": 1580,
+                "stars": 1581,
                 "topics": [
                   "solidjs",
                   "typescript"
@@ -2100,11 +2100,11 @@
                 "id": 130884470,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T11:05:42Z",
-                "open_issues": 76,
+                "last_commit": "2026-12-03T00:50:54Z",
+                "open_issues": 81,
                 "owner": "solidjs",
                 "repo": "solid",
-                "stars": 37050,
+                "stars": 37079,
                 "topics": [
                   "declarative",
                   "fine-grained",
@@ -2207,7 +2207,7 @@
                 "open_issues": 14,
                 "owner": "lxsmnsyc",
                 "repo": "terracotta",
-                "stars": 712,
+                "stars": 711,
                 "topics": [
                   "a11y",
                   "accessibility",
@@ -2699,7 +2699,7 @@
                 "open_issues": 99,
                 "owner": "infi-pc",
                 "repo": "locatorjs",
-                "stars": 1830,
+                "stars": 1829,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:12:10.187Z"
@@ -3022,11 +3022,11 @@
                 "id": 352861350,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T15:16:18Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-02T12:17:57Z",
+                "open_issues": 1,
                 "owner": "solidjs",
                 "repo": "solid-start",
-                "stars": 5927,
+                "stars": 5928,
                 "topics": [
                   "file-system-routing",
                   "fine-grained-reactivity",
@@ -3298,7 +3298,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:34:19.716Z",
+    "last_updated": "2026-12-03T04:42:07.250Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated resources on building sites with SolidJS, a brand new way(now 1.0) to build Javascript based interactive web applications. A very close looking cousin to React/JSX by syntax, and to Svelte by few important principles(compiler and fine-grained reactivity), it's a highly optimised way to deliver web applications with best-in-class performance. ",
