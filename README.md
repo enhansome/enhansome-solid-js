@@ -7,7 +7,7 @@
   <br>
 </p>
 
-## Awesome Solid.js [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,648 | 🐛 102 | 📅 2026-09-02
+## Awesome Solid.js [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,907 | 🐛 101 | 📅 2026-09-02
 
 > A curated list of awesome things related to SolidJS
 
@@ -41,9 +41,9 @@
 
 ### Official Resources
 
-* [GitHub Repo](https://github.com/solidjs/solid) ⭐ 37,079 | 🐛 81 | 🌐 TypeScript | 📅 2026-12-03
-* [Release Notes](https://github.com/solidjs/solid/releases) ⭐ 37,079 | 🐛 81 | 🌐 TypeScript | 📅 2026-12-03
-* [Playground](https://github.com/solidjs/solid-playground) ⭐ 248 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-27
+* [GitHub Repo](https://github.com/solidjs/solid) ⭐ 37,293 | 🐛 122 | 🌐 TypeScript | 📅 2027-01-02
+* [Release Notes](https://github.com/solidjs/solid/releases) ⭐ 37,293 | 🐛 122 | 🌐 TypeScript | 📅 2027-01-02
+* [Playground](https://github.com/solidjs/solid-playground) ⭐ 249 | 🐛 24 | 🌐 TypeScript | 📅 2026-12-09
 * [Official Guide](https://www.solidjs.com/guide)
 * [Official Tutorial](https://www.solidjs.com/tutorial)
 * [API Reference](https://www.solidjs.com/docs/latest/api)
@@ -101,7 +101,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Official Examples
 
-* [Realworld](https://github.com/solidjs/solid-realworld) ⭐ 236 | 🐛 14 | 🌐 JavaScript | 📅 2023-03-04
+* [Realworld](https://github.com/solidjs/solid-realworld) ⭐ 234 | 🐛 14 | 🌐 JavaScript | 📅 2023-03-04
 * [Hacker News](https://github.com/solidjs/solid-hackernews) ⭐ 166 | 🐛 3 | 🌐 JavaScript | 📅 2024-03-13
 * [Todo MVC](https://github.com/solidjs/solid-todomvc) ⭐ 36 | 🐛 1 | 🌐 TypeScript | 📅 2023-04-02
 * [Official Examples](https://www.solidjs.com/examples)
@@ -114,8 +114,8 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Starter Kits
 
-* [Solid Templates](https://github.com/solidjs/templates) ⭐ 546 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29(official)
-* [DBEST Stack](https://github.com/itsyoboieltr/dbest-stack) ⭐ 98 | 🐛 0 | 🌐 TypeScript | 📅 2024-08-25 - DrizzleORM, Bun, ElysiaJS, SolidStart, Tailwind CSS stack.
+* [Solid Templates](https://github.com/solidjs/templates) ⭐ 547 | 🐛 14 | 🌐 TypeScript | 📅 2026-12-22(official)
+* [DBEST Stack](https://github.com/itsyoboieltr/dbest-stack) ⭐ 97 | 🐛 0 | 🌐 TypeScript | 📅 2024-08-25 - DrizzleORM, Bun, ElysiaJS, SolidStart, Tailwind CSS stack.
 * [Solid + Supabase Starter Kit](https://github.com/one-aalam/solid-starter-kit) ⭐ 75 | 🐛 2 | 🌐 TypeScript | 📅 2022-01-29 - Solid + Supabase Starter Kit is an opinionated boilerplate, with all the bells and whistles you want ready, up and running when starting a SolidJS project with Supabase
 * [Solid + Wundergraph](https://github.com/verdavaine/solidgraph) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2022-08-30 - Build applications with SolidJs and WunderGraph
 * [Solid + Vite + Electron Starter](https://github.com/tgrassl/solid-vite-electron) ⭐ 13 | 🐛 0 | 🌐 TypeScript | 📅 2023-01-07 - Build an Electron app with SolidJS
@@ -173,8 +173,8 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ### Open Source
 
-* [Codeimage.dev](https://github.com/riccardoperra/codeimage) ⭐ 2,095 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30 - Create elegant screenshots of your source code. Built with SolidJS
-* [Tura](https://github.com/Tura-AI/tura) ⭐ 666 | 🐛 5 | 🌐 Rust | 📅 2026-10-07 - Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it. Its desktop GUI is built with SolidJS.
+* [Codeimage.dev](https://github.com/riccardoperra/codeimage) ⭐ 2,095 | 🐛 8 | 🌐 TypeScript | 📅 2026-12-19 - Create elegant screenshots of your source code. Built with SolidJS
+* [Tura](https://github.com/Tura-AI/tura) ⭐ 669 | 🐛 6 | 🌐 Rust | 📅 2026-12-28 - Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it. Its desktop GUI is built with SolidJS.
   *more coming soon...*
 * [Bloki.app](https://github.com/MrFoxPro/bloki) ⭐ 43 | 🐛 0 | 🌐 TypeScript | 📅 2024-10-14 - Blocks-based collaborative editor
 
@@ -183,7 +183,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ### Apps/Websites
 
-* [Made in Solid](https://github.com/solidjs-community/made-in-solid#readme) ⭐ 108 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-26 - SolidJS Portfolio — What have people built with it?
+* [Made in Solid](https://github.com/solidjs-community/made-in-solid#readme) ⭐ 109 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-26 - SolidJS Portfolio — What have people built with it?
 * [ambient-rvx.web.app](https://ambient-rvx.web.app/)
 * [artbyqreature.com](https://artbyqreature.com/)
 
@@ -192,8 +192,8 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ## 🛠️ Tooling
 
-* [ArkEnv](https://github.com/yamcodes/arkenv) ⭐ 151 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01 - Environment variable validation from editor to runtime, integrates with Solid and SolidStart via its Vite plugin.
-* [bun-plugin-solid](https://github.com/DaniGuardiola/bun-plugin-solid) ⭐ 50 | 🐛 2 | 🌐 TypeScript | 📅 2023-12-12 - A plugin to compile Solid.js with Bun.
+* [ArkEnv](https://github.com/yamcodes/arkenv) ⭐ 153 | 🐛 32 | 🌐 TypeScript | 📅 2027-01-02 - Environment variable validation from editor to runtime, integrates with Solid and SolidStart via its Vite plugin.
+* [bun-plugin-solid](https://github.com/DaniGuardiola/bun-plugin-solid) ⭐ 50 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-29 - A plugin to compile Solid.js with Bun.
 
 ## 📦 Components & Libraries
 
@@ -213,7 +213,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Overlay
 
-* [Solid Floating UI](https://github.com/lxsmnsyc/solid-floating-ui) ⭐ 98 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-17
+* [Solid Floating UI](https://github.com/lxsmnsyc/solid-floating-ui) ⭐ 99 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-17
 * [Solid Dismiss](https://github.com/aquaductape/solid-dismiss) ⭐ 53 | 🐛 2 | 🌐 TypeScript | 📅 2024-05-24
 * [Solid Popper](https://github.com/lxsmnsyc/solid-popper) ⭐ 39 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-17
 * [Solid Tippy](https://github.com/lxsmnsyc/solid-tippy) ⭐ 36 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-17 ([NPM](https://www.npmjs.com/package/solid-tippy))
@@ -225,9 +225,9 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Icons
 
-* [Unplugin Icons](https://github.com/antfu/unplugin-icons) ⭐ 4,962 | 🐛 88 | 🌐 TypeScript | 📅 2026-09-11 ([NPM](https://www.npmjs.com/package/unplugin-icons))
-* [Solid Icons](https://github.com/x64Bits/solid-icons) ⭐ 354 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-18 ([NPM](https://www.npmjs.com/package/solid-icons))
-* [Solid SVG](https://github.com/jfgodoy/vite-plugin-solid-svg) ⭐ 93 | 🐛 6 | 🌐 TypeScript | 📅 2024-03-26 ([NPM](https://www.npmjs.com/package/vite-plugin-solid-svg))
+* [Unplugin Icons](https://github.com/antfu/unplugin-icons) ⭐ 4,962 | 🐛 86 | 🌐 TypeScript | 📅 2026-12-12 ([NPM](https://www.npmjs.com/package/unplugin-icons))
+* [Solid Icons](https://github.com/x64Bits/solid-icons) ⭐ 354 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-18 ([NPM](https://www.npmjs.com/package/solid-icons))
+* [Solid SVG](https://github.com/jfgodoy/vite-plugin-solid-svg) ⭐ 91 | 🐛 7 | 🌐 TypeScript | 📅 2024-03-26 ([NPM](https://www.npmjs.com/package/vite-plugin-solid-svg))
 * [Solid HeroIcons](https://github.com/amoutonbrady/solid-heroicons) ⭐ 82 | 🐛 5 | 🌐 TypeScript | 📅 2024-03-14 ([NPM](https://www.npmjs.com/package/@amoutonbrady/solid-heroicons))
 * [Phosphor Solid](https://www.npmjs.com/package/phosphor-solid)
 
@@ -240,11 +240,11 @@ Ryan's in-depth streams on all things Solid & reactivity
 #### Charts
 
 * [Solid ApexCharts](https://github.com/wobsoriano/solid-apexcharts) ⭐ 77 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-27
-* [Solid Chart.js](https://github.com/s0ftik3/solid-chartjs) ⭐ 63 | 🐛 4 | 🌐 TypeScript | 📅 2024-07-14 ([NPM](https://www.npmjs.com/package/solid-chartjs))
+* [Solid Chart.js](https://github.com/s0ftik3/solid-chartjs) ⭐ 65 | 🐛 4 | 🌐 TypeScript | 📅 2024-07-14 ([NPM](https://www.npmjs.com/package/solid-chartjs))
 
 #### Animation
 
-* [Solid Transition Group](https://github.com/solidjs/solid-transition-group) ⭐ 301 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-20(official)
+* [Solid Transition Group](https://github.com/solidjs/solid-transition-group) ⭐ 300 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-20(official)
 * [Solid Spring](https://github.com/Aslemammad/solid-spring) ⭐ 86 | 🐛 7 | 🌐 TypeScript | 📅 2024-03-03
 * [Solid Flip](https://github.com/otonashixav/solid-flip) ⚠️ Archived
 * [Solid Particles - Particles, confetti, fireworks and more animations](https://github.com/tsparticles/solid) ⚠️ Archived
@@ -255,20 +255,20 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Map
 
-* [Solid MapGL](https://github.com/GIShub4/solid-map-gl) ⭐ 137 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-29
+* [Solid MapGL](https://github.com/GIShub4/solid-map-gl) ⭐ 138 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-27
 
 <!-- #### Audio / Video -->
 
 #### Markdown
 
-* [Solid Markdown](https://github.com/andi23rosca/solid-markdown) ⭐ 147 | 🐛 8 | 🌐 TypeScript | 📅 2025-11-29 - Render Markdown as Solid components
-* [Solid MDX](https://github.com/high1/solid-jsx) ⭐ 87 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-02
+* [Solid Markdown](https://github.com/andi23rosca/solid-markdown) ⭐ 146 | 🐛 8 | 🌐 TypeScript | 📅 2025-11-29 - Render Markdown as Solid components
+* [Solid MDX](https://github.com/high1/solid-jsx) ⭐ 87 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-31
 
 #### Drag and Drop
 
-* [Neodrag](https://github.com/PuruVJ/neodrag) ⭐ 2,452 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-27 ([NPM](https://www.npmjs.com/package/@neodrag/solid))
+* [Neodrag](https://github.com/PuruVJ/neodrag) ⭐ 2,451 | 🐛 81 | 🌐 TypeScript | 📅 2026-11-27 ([NPM](https://www.npmjs.com/package/@neodrag/solid))
 * [Solid DND Directive](https://github.com/isaacHagoel/solid-dnd-directive) ⭐ 86 | 🐛 6 | 🌐 TypeScript | 📅 2021-10-05
-* [dnd kit](https://github.com/kachurun/dnd-kit-solid) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2025-05-23 - SolidJS adapter for [dnd kit](https://next.dndkit.com/)
+* [dnd kit](https://github.com/kachurun/dnd-kit-solid) ⭐ 11 | 🐛 0 | 🌐 TypeScript | 📅 2025-05-23 - SolidJS adapter for [dnd kit](https://next.dndkit.com/)
 * [Solid DnD](https://solid-dnd.com/)
 
 <!-- #### PDF -->
@@ -281,8 +281,8 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### List
 
-* [Virtua](https://github.com/inokawa/virtua) ⭐ 3,776 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-03 ([NPM](https://www.npmjs.com/package/virtua))
-* [Solid Virtual Container](https://github.com/minht11/solid-virtual-container) ⭐ 88 | 🐛 5 | 🌐 TypeScript | 📅 2022-05-15 ([NPM](https://www.npmjs.com/package/@minht11/solid-virtual-container))
+* [Virtua](https://github.com/inokawa/virtua) ⭐ 3,785 | 🐛 58 | 🌐 TypeScript | 📅 2026-12-26 ([NPM](https://www.npmjs.com/package/virtua))
+* [Solid Virtual Container](https://github.com/minht11/solid-virtual-container) ⭐ 87 | 🐛 5 | 🌐 TypeScript | 📅 2022-05-15 ([NPM](https://www.npmjs.com/package/@minht11/solid-virtual-container))
 * [TanStack Virtual](https://tanstack.com/virtual/v3) ([NPM](https://www.npmjs.com/package/@tanstack/solid-virtual))
 
 #### Scrollbar
@@ -291,7 +291,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 #### Select
 
-* [Solid Select](https://github.com/thisbeyond/solid-select) ⭐ 199 | 🐛 22 | 🌐 TypeScript | 📅 2026-01-16
+* [Solid Select](https://github.com/thisbeyond/solid-select) ⭐ 200 | 🐛 23 | 🌐 TypeScript | 📅 2026-01-16
 * [Solid Multi-select](https://github.com/DigiChanges/solid-multiselect) ⭐ 17 | 🐛 2 | 🌐 TypeScript | 📅 2022-03-10
 
 #### Slider
@@ -330,42 +330,42 @@ Ryan's in-depth streams on all things Solid & reactivity
 
 ### Routing
 
-* [Solid App Router](https://github.com/solidjs/solid-app-router) ⭐ 1,333 | 🐛 39 | 🌐 TypeScript | 📅 2026-11-20(official)
+* [Solid App Router](https://github.com/solidjs/solid-app-router) ⭐ 1,336 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-20(official)
 * [Solid Tiny Router](https://github.com/LXSMNSYC/solid-tiny-router) ⭐ 24 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-03 - Tiny routing library for SolidJS
-* [Solid Typefu Router5](https://github.com/mikeplus64/solid-typefu-router5) ⭐ 18 | 🐛 0 | 🌐 TypeScript | 📅 2023-01-14
+* [Solid Typefu Router5](https://github.com/mikeplus64/solid-typefu-router5) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2023-01-14
 
 ### SEO
 
-* [Solid Meta](https://github.com/solidjs/solid-meta) ⭐ 162 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-17(official)
+* [Solid Meta](https://github.com/solidjs/solid-meta) ⭐ 164 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-17(official)
 
 ### Internationalisation
 
-* [Typesafe i18n](https://github.com/ivanhofer/typesafe-i18n/tree/main/packages/adapter-solid) ⭐ 2,477 | 🐛 43 | 🌐 TypeScript | 📅 2026-03-22 - SolidJS adapter for [typesafe-i18n](https://github.com/ivanhofer/typesafe-i18n) ⭐ 2,477 | 🐛 43 | 🌐 TypeScript | 📅 2026-03-22
-* [Solid Primitives — i18n](https://github.com/solidjs-community/solid-primitives/tree/main/packages/i18n#readme) ⭐ 1,581 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-01 - Library of internationalisation primitives.
+* [Typesafe i18n](https://github.com/ivanhofer/typesafe-i18n/tree/main/packages/adapter-solid) ⭐ 2,478 | 🐛 43 | 🌐 TypeScript | 📅 2026-03-22 - SolidJS adapter for [typesafe-i18n](https://github.com/ivanhofer/typesafe-i18n) ⭐ 2,478 | 🐛 43 | 🌐 TypeScript | 📅 2026-03-22
+* [Solid Primitives — i18n](https://github.com/solidjs-community/solid-primitives/tree/main/packages/i18n#readme) ⭐ 1,587 | 🐛 5 | 🌐 TypeScript | 📅 2027-01-01 - Library of internationalisation primitives.
 * [i18n-pro/solid](https://github.com/i18n-pro/solid) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-06 - Lightweight, simple, flexible, automatic translation internationalization tool for Solid
 
 ### State Management
 
-* [Effector](https://github.com/effector/effector/tree/master/packages/effector-solid) ⭐ 4,854 | 🐛 171 | 🌐 TypeScript | 📅 2026-11-26
+* [Effector](https://github.com/effector/effector/tree/master/packages/effector-solid) ⭐ 4,848 | 🐛 180 | 🌐 TypeScript | 📅 2026-12-10
 * [Solid Zustand](https://github.com/wobsoriano/solid-zustand) ⭐ 152 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-10
-* [Solid Services](https://github.com/exelord/solid-services) ⭐ 102 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27
+* [Solid Services](https://github.com/exelord/solid-services) ⭐ 102 | 🐛 6 | 🌐 TypeScript | 📅 2026-12-12
 * [Solid Nanostores](https://github.com/nanostores/solid) ⭐ 82 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-14
 * [Solid Jotai](https://github.com/wobsoriano/solid-jotai) ⭐ 37 | 🐛 1 | 🌐 TypeScript | 📅 2025-03-15
 * [Gstatem](https://github.com/gstatem/gstatem) ⭐ 17 | 🐛 0 | 🌐 TypeScript | 📅 2022-04-08
 
 ### Web Components
 
-* [Solid Element](https://github.com/solidjs/solid/tree/main/packages/solid-element) ⭐ 37,079 | 🐛 81 | 🌐 TypeScript | 📅 2026-12-03 - Library for authoring web components with SolidJS.
+* [Solid Element](https://github.com/solidjs/solid/tree/main/packages/solid-element) ⭐ 37,293 | 🐛 122 | 🌐 TypeScript | 📅 2027-01-02 - Library for authoring web components with SolidJS.
 * [Lume Element](https://github.com/lume/element) ⭐ 190 | 🐛 32 | 🌐 TypeScript | 📅 2026-04-25 - Fast and simple custom elements
 
 ### Frameworks & Component Libraries
 
-* [Suid](https://github.com/swordev/suid) ⭐ 748 | 🐛 52 | 🌐 TypeScript | 📅 2025-07-05 - A port of Material-UI (MUI) built with Solid.js
-* [Solid Headless](https://github.com/LXSMNSYC/solid-headless) ⭐ 711 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-19 - Headless UI for SolidJS
-* [Solid ARIA](https://github.com/solidjs-community/solid-aria) ⭐ 294 | 🐛 18 | 🌐 TypeScript | 📅 2022-11-07 - A library of high-quality primitives that help you build accessible user interfaces with SolidJS
+* [Suid](https://github.com/swordev/suid) ⭐ 749 | 🐛 52 | 🌐 TypeScript | 📅 2025-07-05 - A port of Material-UI (MUI) built with Solid.js
+* [Solid Headless](https://github.com/LXSMNSYC/solid-headless) ⭐ 712 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-14 - Headless UI for SolidJS
+* [Solid ARIA](https://github.com/solidjs-community/solid-aria) ⭐ 293 | 🐛 18 | 🌐 TypeScript | 📅 2022-11-07 - A library of high-quality primitives that help you build accessible user interfaces with SolidJS
 * [Solid CodeMirror](https://github.com/riccardoperra/solid-codemirror) ⭐ 74 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-18 - CodeMirror 6 component for SolidJS (yes, there are two)
 * [Solid RevKit](https://github.com/specialdoom/solid-rev-kit) ⚠️ Archived - RevKit UI for SolidJS
-* [Solid Knobs](https://github.com/tahti-studio/solid-knobs) ⭐ 35 | 🐛 2 | 🌐 TypeScript | 📅 2022-12-04 - Primitives for building user-friendly controls with SolidJS
+* [Solid Knobs](https://github.com/tahti-studio/solid-knobs) ⚠️ Archived - Primitives for building user-friendly controls with SolidJS
 * [Solid Material](https://github.com/ceopaludetto/solid-material) ⚠️ Archived
 * [Solid CodeMirror](https://github.com/nimeshnayaju/solid-codemirror) ⚠️ Archived - CodeMirror 6 component for SolidJS
 * [Solid Blocks](https://atk.github.io/solid-blocks) - UI building blocks for SolidJS.
@@ -389,7 +389,7 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 
 * [Solid Use](https://github.com/lxsmnsyc/solid-use) ⭐ 194 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - A collection of SolidJS utilities
 * [Solid Immer](https://github.com/myWsq/solid-immer) ⭐ 70 | 🐛 1 | 🌐 TypeScript | 📅 2022-03-12
-* [Solid Proxies](https://github.com/Exelord/solid-proxies) ⭐ 69 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-16 - Solid.js library adding signaling to built-in non-primitives
+* [Solid Proxies](https://github.com/Exelord/solid-proxies) ⭐ 68 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-16 - Solid.js library adding signaling to built-in non-primitives
 * [Solid Hooks](https://github.com/any-hooks/solid-hooks) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2023-12-04 - A high-quality & reliable Solid Hooks library.
 * [Solid Request](https://github.com/NelsonYong/solid-request) ⭐ 4 | 🐛 0 | 🌐 TypeScript | 📅 2023-05-16
 * [Solid Primitives](https://github.com/davedbase/solid-primitives) ⭐ 2 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-19
@@ -398,54 +398,54 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 ### Querying/GraphQL
 
 * [Solid URQL](https://github.com/Acidic9/solid-urql) ⭐ 34 | 🐛 9 | 🌐 TypeScript | 📅 2022-05-31
-* [@stitchapi/solid](https://github.com/rejifald/StitchAPI/tree/main/packages/solid) ⭐ 21 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-30 ([NPM](https://www.npmjs.com/package/@stitchapi/solid)) - Streaming-first StitchAPI bindings: typed, validated `createStitch` / `createStitchStream` primitives that reconcile a Solid store as response deltas arrive.
+* [@stitchapi/solid](https://github.com/rejifald/StitchAPI/tree/main/packages/solid) ⭐ 20 | 🐛 113 | 🌐 TypeScript | 📅 2027-01-01 ([NPM](https://www.npmjs.com/package/@stitchapi/solid)) - Streaming-first StitchAPI bindings: typed, validated `createStitch` / `createStitchStream` primitives that reconcile a Solid store as response deltas arrive.
 * [TanStack Solid Query](https://tanstack.com/query/v4) ([NPM](https://www.npmjs.com/package/@tanstack/solid-query))
 
 ### Testing
 
-* [Solid Testing Library](https://github.com/solidjs/solid-testing-library) ⭐ 231 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-02(official)
+* [Solid Testing Library](https://github.com/solidjs/solid-testing-library) ⭐ 233 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-02(official)
 * [Solid Jest](https://github.com/solidjs/solid-jest) ⭐ 33 | 🐛 5 | 🌐 JavaScript | 📅 2023-05-19(official)
 * [solid-register](https://github.com/atk/solid-register) ⭐ 18 | 🐛 1 | 🌐 TypeScript | 📅 2022-05-07
 
 ### DX
 
-* [LocatorJS](https://github.com/infi-pc/locatorjs) ⭐ 1,829 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-01 - Click on any component to go to it's code. (it's also built with SolidJS)
-* [ESLint for Solid](https://github.com/joshwilsonvu/eslint-plugin-solid) ⭐ 269 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-20 - Solid-specific linting rules for ESLint
-* [Babel Solid Plugin - Labels](https://github.com/LXSMNSYC/babel-plugin-solid-labels) ⭐ 257 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-22 - Simple, reactive labels for SolidJS
+* [LocatorJS](https://github.com/infi-pc/locatorjs) ⭐ 1,828 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-01 - Click on any component to go to it's code. (it's also built with SolidJS)
+* [ESLint for Solid](https://github.com/joshwilsonvu/eslint-plugin-solid) ⭐ 269 | 🐛 19 | 🌐 TypeScript | 📅 2026-12-22 - Solid-specific linting rules for ESLint
+* [Babel Solid Plugin - Labels](https://github.com/LXSMNSYC/babel-plugin-solid-labels) ⭐ 258 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-08 - Simple, reactive labels for SolidJS
 * [Babel Solid Plugin - Undestructure](https://github.com/orenelbaum/babel-plugin-solid-undestructure) ⭐ 102 | 🐛 8 | 🌐 JavaScript | 📅 2024-07-14 - Destructure component props without losing reactivity
 * [Solid Refresh (HMR)](https://github.com/solidjs/solid-refresh) ⭐ 100 | 🐛 23 | 🌐 TypeScript | 📅 2026-04-17(official) - HMR for Solid for various bundlers
 * [vite-plugin-inline-css-modules](https://github.com/Bluskript/vite-plugin-inline-css-modules) ⭐ 76 | 🐛 2 | 🌐 TypeScript | 📅 2024-04-16 - Zero runtime plugin to write CSS modules inside of component files
 * [ESBuild Solid Plugin](https://github.com/amoutonbrady/esbuild-plugin-solid) ⭐ 66 | 🐛 4 | 🌐 TypeScript | 📅 2025-02-10 ([NPM](https://www.npmjs.com/package/esbuild-plugin-solid)) - Plugin to compile solid-js jsx components with ESbuild.
 * [Roll-up preset for Solid Libraries](https://github.com/amoutonbrady/rollup-preset-solid) ⭐ 45 | 🐛 2 | 🌐 TypeScript | 📅 2025-02-10 - Preset for rollup to bundle your solid libraries with rollup
-* [Solid SFC(Experimental)](https://github.com/LXSMNSYC/solid-sfc) ⭐ 26 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-17 - Experimental SFC compiler for SolidJS
+* [Solid SFC(Experimental)](https://github.com/LXSMNSYC/solid-sfc) ⭐ 27 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-07 - Experimental SFC compiler for SolidJS
 
 ### Styling
 
-* [Solid Styled](https://github.com/LXSMNSYC/solid-styled) ⭐ 196 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-17 - Reactive stylesheets for SolidJS
+* [Solid Styled](https://github.com/LXSMNSYC/solid-styled) ⭐ 198 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-07 - Reactive stylesheets for SolidJS
 * [Discrete Typography](https://github.com/zaydek/discrete-typography) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2022-07-05 - Experimental tool inspired by Capsize, implemented in Solid JS. Generates x-height and cap-height CSS
 
 ### Storage
 
 * [Solid Dexie](https://github.com/faassen/solid-dexie) ⭐ 68 | 🐛 2 | 🌐 TypeScript | 📅 2025-10-13 - Dexie(wrapper around IndexedDB) integration for Solid
-* [Solid Cache](https://github.com/lxsmnsyc/solid-cache) ⭐ 37 | 🐛 1 | 🌐 TypeScript | 📅 2025-03-14 - Resource caching in SolidJS
+* [Solid Cache](https://github.com/lxsmnsyc/solid-cache) ⭐ 38 | 🐛 1 | 🌐 TypeScript | 📅 2025-03-14 - Resource caching in SolidJS
 * [Fireproof](https://use-fireproof.com/) - Pure JS, zero dependency, CRDT database for SolidJS - runs in the browser and connects to any cloud or backend
 
 ### SSR
 
-* [Solid Start](https://github.com/solidjs/solid-start) ⭐ 5,928 | 🐛 1 | 🌐 TypeScript | 📅 2026-12-02 - Official meta framework for SolidJS
-* [create-jd-app](https://github.com/OrJDev/create-jd-app) ⭐ 668 | 🐛 0 | 🌐 TypeScript | 📅 2025-03-21 - The quickest and most efficient way to start new full stack, type safed Solid web app
+* [Solid Start](https://github.com/solidjs/solid-start) ⭐ 5,923 | 🐛 0 | 🌐 TypeScript | 📅 2027-01-01 - Official meta framework for SolidJS
+* [create-jd-app](https://github.com/OrJDev/create-jd-app) ⭐ 669 | 🐛 0 | 🌐 TypeScript | 📅 2025-03-21 - The quickest and most efficient way to start new full stack, type safed Solid web app
 * [Solidus JS](https://github.com/Perivel/solidus-js) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2023-02-24 - Plug-and-Play SSR for SolidJS (In Development)
 
 ### Works with Solid
 
-* [Mitosis](https://github.com/BuilderIO/mitosis) ⭐ 14,500 | 🐛 180 | 🌐 TypeScript | 📅 2026-11-27([playground](https://mitosis.builder.io/?outputTab=solid))
+* [Mitosis](https://github.com/BuilderIO/mitosis) ⭐ 14,509 | 🐛 185 | 🌐 TypeScript | 📅 2026-12-17([playground](https://mitosis.builder.io/?outputTab=solid))
 * [Vite Plugin - SSR](https://vite-plugin-ssr.com/)([Solid Example](https://github.com/brillout/vite-plugin-ssr/tree/master/examples/solid) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-06-08)
 * [Astro](https://astro.build/)
 
 ### Misc.
 
 * [Solid Command Palette](https://github.com/itaditya/solid-command-palette) ⭐ 165 | 🐛 13 | 🌐 TypeScript | 📅 2024-07-28 - UI Library for Command Palette in SolidJS webapps
-* [Solid Firebase](https://github.com/wobsoriano/solid-firebase/) ⭐ 82 | 🐛 1 | 🌐 TypeScript | 📅 2023-08-07
+* [Solid Firebase](https://github.com/wobsoriano/solid-firebase/) ⭐ 81 | 🐛 1 | 🌐 TypeScript | 📅 2023-08-07
 * [React2Solid](https://github.com/rrjanbiah/react2solid) ⭐ 54 | 🐛 2 | 🌐 TypeScript | 📅 2022-04-12
 * [Solid Emoji Picker](https://github.com/LXSMNSYC/solid-emoji-picker) ⭐ 35 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-17 - Unstyled emoji picker for SolidJS
 * [Solid Giphy](https://github.com/lxsmnsyc/solid-giphy) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-05
@@ -455,4 +455,4 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
